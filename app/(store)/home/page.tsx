@@ -1,4 +1,4 @@
-import ProductList from "./ProductList"
+import ProductList from "./components/ProductList"
 
 async function getProducts() { //vai mostrar o oii mesmo se a função ainda não terminou de carregar, para o usuário poder ver alguma coisa em tela
   const res = await fetch('https://fakestoreapi.com/products')
@@ -12,7 +12,7 @@ export default async function Home() {
   return (
     <>
       <main>
-        <ProductList products={products}/>
+        znkjnsjdfbjfb<ProductList products={products}/>
       </main>
     </>
   )
